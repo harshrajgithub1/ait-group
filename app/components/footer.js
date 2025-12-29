@@ -89,10 +89,11 @@ const Footer = () => {
           <div className="container">
             <div className="row justify-content-between align-items-center">
               <div className="col-lg-6">
-                <p className="copyright-text">
-                  Copyright <i className="fal fa-copyright" /> 2024{" "}
-                  All Rights Reserved.
-                </p>
+              <p className="copyright-text">
+  Copyright <i className="fal fa-copyright" />{" "}
+  {new Date().getFullYear()} All Rights Reserved.
+</p>
+
               </div>
               <div className="col-lg-6 text-lg-end text-center">
                 <div className="footer-links">
