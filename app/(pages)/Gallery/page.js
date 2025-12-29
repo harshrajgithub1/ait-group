@@ -58,8 +58,8 @@ const images = [
   "assets/img/AITphoto/vechicle inspection-3.jpeg",
   "assets/img/AITphoto/vechicle inspection.jpeg",
   "assets/img/AITphoto/vector group check.jpg",
-  "assets/img/AITphoto/visual inspection-6.jpeg",
-  "assets/img/AITphoto/visual inspection.jpeg",
+ "assets/img/AITphoto/visual inspection-6.jpeg",
+  // "assets/img/AITphoto/visual inspection.jpeg",
   "assets/img/AITphoto/WELD THICKNESS CHECK.jpeg",
   "assets/img/AITphoto/WET LEAKAGE TEST.jpg",
 
